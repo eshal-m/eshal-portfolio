@@ -12,7 +12,7 @@ function Collage() {
     <div className="collage" aria-label="Photos">
       {['f1', 'f2', 'f3'].map((cls, i) => (
         <figure key={cls} className={`fr ${cls}`}>
-          <div className="ph">{photos[i] ? <img src={photos[i]} alt="" /> : `Photo ${i + 1}`}</div>
+          <div className="ph">{photos[i] ? <img src={photos[i]} alt={content.about.photoAlts?.[i] ?? ''} /> : `Photo ${i + 1}`}</div>
         </figure>
       ))}
     </div>
