@@ -5,6 +5,7 @@ Built with:
 - Plain CSS, with custom SVG artwork and scroll-driven animation (no animation library)
 - Cinzel and Lora fonts, self-hosted with Fontsource
 - Deployed on Netlify
+
 Features:
 - A peacock that fans open as you scroll
 - Headings that type themselves out, and flowers that bloom as each section appears
