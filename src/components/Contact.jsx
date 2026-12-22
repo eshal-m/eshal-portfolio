@@ -1,6 +1,6 @@
 import { useMemo, useRef } from 'react'
 import { content } from '../content'
-import { useElementSize } from '../hooks'
+import { useElementSize, linkProps } from '../hooks'
 import { pathSampler, offsetPoint } from '../lib/path'
 import { Scene, Typed, Reveal } from './Scene'
 import Flower from './Flower'
@@ -43,9 +43,9 @@ export default function Contact() {
         <Reveal>{contact.message}</Reveal>
         <Reveal as="a" className="mail" href={`mailto:${links.email}`}>{links.email}</Reveal>
         <Reveal as="div" className="pills">
-          <a href={links.linkedin}>LinkedIn</a>
-          <a href={links.github}>GitHub</a>
-          <a href={links.resume}>Résumé</a>
+          <a href={links.linkedin} {...linkProps(links.linkedin)}>LinkedIn</a>
+          <a href={links.github} {...linkProps(links.github)}>GitHub</a>
+          <a href={links.resume} {...linkProps(links.resume)}>Résumé</a>
         </Reveal>
         <ArchFlowers w={w} h={h} />
       </div>

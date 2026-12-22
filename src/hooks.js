@@ -2,6 +2,9 @@ import { useEffect, useState } from 'react'
 
 export const cx = (...parts) => parts.filter(Boolean).join(' ')
 
+// Links to other websites open in a new tab
+export const linkProps = (href) => (/^https?:/.test(href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})
+
 export const reducedMotion =
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 

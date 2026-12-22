@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { content } from '../content'
 import { photos } from '../assets'
-import { cx } from '../hooks'
+import { cx, linkProps } from '../hooks'
 import { pathSampler } from '../lib/path'
 import { Scene, Typed, Reveal, useScene } from './Scene'
 import Flower from './Flower'
@@ -100,7 +100,7 @@ function Vine() {
 function ResumeLink() {
   const { done } = useScene()
   return (
-    <a className={cx('next', done && 'show')} href={content.links.resume}>
+    <a className={cx('next', done && 'show')} href={content.links.resume} {...linkProps(content.links.resume)}>
       {content.about.cta}
     </a>
   )

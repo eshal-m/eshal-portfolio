@@ -26,7 +26,8 @@ export function Scene({ id, label, className, children }) {
           io.disconnect()
         }
       },
-      { threshold: 0.25 },
+      // Fire when the top of the scene is well inside the screen (works for very tall scenes on phones too)
+      { threshold: 0, rootMargin: '0px 0px -15% 0px' },
     )
     io.observe(ref.current)
     return () => io.disconnect()

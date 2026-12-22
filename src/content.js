@@ -5,7 +5,7 @@ export const content = {
   name: { first: 'Eshal', last: 'Mirza' },
   tagline: 'Developer, researcher, painter',
   links: {
-    resume: '#',
+    resume: 'https://drive.google.com/file/d/1H-DxFqUhijj83jOwf7qt7vjUOQTyJldc/view?usp=sharing',
     email: 'eshalmirza@gmail.com',
     linkedin: 'https://www.linkedin.com/in/eshal-mirza-245b3423a',
     github: 'https://github.com/eshal-m',
@@ -26,7 +26,7 @@ export const content = {
     facts: [
       { label: 'Studying', value: 'Computing at Queen\u2019s' },
       { label: 'Building', value: 'Software and research tools' },
-      { label: 'Painting', value: 'Acrylic, and I sell my work' },
+      { label: 'Painting', value: 'Acrylic and watercolour, and I sell my work' },
     ],
   },
   experience: {
@@ -62,14 +62,14 @@ export const content = {
           'I supported policy research and community events, and spoke with 500+ constituents in person to connect them with resources. I also worked as a youth activist for UNU-INWEH, a United Nations branch.',
       },
       {
-        dates: 'Dates here',
+        dates: 'September 2026 \u2013 Present',
         role: 'Vice President',
         org: 'Queen\u2019s Pakistani Student Association',
         summary:
           'I plan events with hundreds of attendees that bring a cultural community together. I help organize team meetings and planning, and the role relies heavily on communication.',
       },
       {
-        dates: 'Dates here',
+        dates: 'September 2026 \u2013 Present',
         role: 'Equity Relations and Outreach Coordinator',
         org: 'Queen\u2019s Computing Student Association',
         summary:
@@ -95,6 +95,14 @@ export const content = {
         'I\u2019m a painter, so I built the tool I wished I had. I mapped the colour codes of six acrylic paints, and Paint Mixer lets you pick any colour from a photo and tells you how to mix it from them. Instead of averaging RGB values, it models pigment mixing as a weighted geometric blend, which is closer to how real paint behaves, and uses a randomized local search to find the best combination. I tested it with 15+ people using real paint. The paintings here are some of mine.',
       tags: 'Python, Pygame',
     },
+    paintingAlts: [
+      'Painting of a person sitting on a bench by a sparkling lake, framed by sunlit trees',
+      'Painting of a sunset over blue mountains above a hillside of pink flowers',
+      'Painting of a stone archway opening onto a balcony with flowers and the sea beyond',
+      'Painting of a person in a blue turban looking across the water at a golden temple',
+      'Painting of a pomegranate and a cut wedge on a soft teal background',
+      'Ink and watercolour sketch of a yellow scooter parked by a blue door and a stone wall',
+    ],
   },
   room: {
     label: 'Project 02',

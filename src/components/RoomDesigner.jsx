@@ -1,6 +1,6 @@
 import { useRef } from 'react'
 import { content } from '../content'
-import { useElementSize } from '../hooks'
+import { useElementSize, linkProps } from '../hooks'
 import { Scene, Typed } from './Scene'
 import Flower from './Flower'
 import RoomIllustration from './RoomIllustration'
@@ -56,7 +56,9 @@ export default function RoomDesigner() {
           <Typed as="h3" text={room.title} />
           <p>{room.description}</p>
           <p className="tags">{room.tags}</p>
-          <a className="btn" href={room.href}>{room.cta}</a>
+          {room.href && room.href !== '#' && (
+            <a className="btn" href={room.href} {...linkProps(room.href)}>{room.cta}</a>
+          )}
         </div>
       </div>
     </Scene>
