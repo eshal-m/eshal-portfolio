@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { content } from '../content'
 import { paintings } from '../assets'
-import { cx } from '../hooks'
+import { cx, linkProps } from '../hooks'
 import { Scene, Typed } from './Scene'
 
 // Width / height of each painting, so frames keep the painting's own shape
@@ -57,6 +57,9 @@ export default function Projects() {
             <h3>{pm.title}</h3>
             <p>{pm.description}</p>
             <p className="tags">{pm.tags}</p>
+            {pm.href && (
+              <a className="btn btn-light" href={pm.href} {...linkProps(pm.href)}>{pm.cta}</a>
+            )}
           </div>
           <Frame index={3} />
           <Frame index={4} />

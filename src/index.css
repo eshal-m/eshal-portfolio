@@ -245,3 +245,19 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,6vw,4.4rem);l
   .gf[data-i="0"]{order:1}.gf[data-i="1"]{order:2}.gf[data-i="2"]{order:3}
   .gf[data-i="3"]{order:4}.gf[data-i="4"]{order:5}.gf[data-i="5"]{order:6}
 }
+
+/* Quick links sit inside the gold frame instead of on top of its corner */
+.quick{top:calc(30px + env(safe-area-inset-top,0px));right:34px}
+/* Never allow sideways scrolling (animated birds start off-screen) */
+html,body{overflow-x:clip}
+.btn-light{border-color:var(--gold);color:var(--gold)}
+.btn-light:hover,.btn-light:focus-visible{background:var(--gold);color:#20362b}
+.pm-text .btn{margin-top:1.1rem}
+/* Phones: everything on the first screen is sized to fit the screen height */
+@media (max-width:799px){
+  .stage{justify-content:flex-start;padding:84px 8vw 78px}
+  .stage h1{font-size:clamp(2.6rem,17vw,5rem)}
+  #fan{flex:1 1 0;min-height:0;height:auto;width:auto;max-width:100%;aspect-ratio:600/700;margin-top:.8rem}
+  .hint{bottom:30px}
+  .quick{top:calc(26px + env(safe-area-inset-top,0px));right:28px}
+}

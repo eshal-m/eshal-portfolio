@@ -1,14 +1,16 @@
 // All of the words on the site live here. Edit this file to change the text.
 // Photos go in src/assets/photos, paintings in src/assets/paintings (see README).
 
+const GITHUB = 'https://github.com/eshal-m'
+
 export const content = {
   name: { first: 'Eshal', last: 'Mirza' },
   tagline: 'Developer, researcher, painter',
   links: {
-    resume: 'https://drive.google.com/file/d/1H-DxFqUhijj83jOwf7qt7vjUOQTyJldc/view?usp=sharing',
+    resume: 'https://drive.google.com/file/d/1N4SZK-wDrCYv8N26i-gktE1QgY6iHLYo/view?usp=sharing',
     email: 'eshalmirza@gmail.com',
     linkedin: 'https://www.linkedin.com/in/eshal-mirza-245b3423a',
-    github: 'https://github.com/eshal-m',
+    github: GITHUB,
   },
   about: {
     eyebrow: 'About',
@@ -94,6 +96,8 @@ export const content = {
       description:
         'I\u2019m a painter, so I built the tool I wished I had. I mapped the colour codes of six acrylic paints, and Paint Mixer lets you pick any colour from a photo and tells you how to mix it from them. Instead of averaging RGB values, it models pigment mixing as a weighted geometric blend, which is closer to how real paint behaves, and uses a randomized local search to find the best combination. I tested it with 15+ people using real paint. The paintings here are some of mine.',
       tags: 'Python, Pygame',
+      cta: 'Check GitHub',
+      href: GITHUB,
     },
     paintingAlts: [
       'Painting of a person sitting on a bench by a sparkling lake, framed by sunlit trees',
@@ -110,8 +114,8 @@ export const content = {
     description:
       'I built Room Designer to picture a room before moving into university. You place furniture in an interactive 3D room with drag and drop. Describe a layout in plain language and Google Gemini arranges it, upload a photo and Google Cloud Vision finds the furniture, or just speak your request using ElevenLabs voice input. It is a full-stack app, and the API keys stay on the backend server for security.',
     tags: 'React, Three.js, Node.js, Express',
-    cta: 'View project',
-    href: '#',
+    cta: 'Check GitHub',
+    href: GITHUB,
   },
   contact: {
     eyebrow: 'Contact',
